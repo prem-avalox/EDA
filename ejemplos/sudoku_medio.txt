@@ -1,0 +1,13 @@
+# Sudoku - Formato TXT
+# 9 líneas con 9 dígitos cada una
+# 0 representa celda vacía, 1-9 son valores fijos
+
+530070000
+600195000
+098000060
+800060003
+400803001
+700020006
+060000280
+000419005
+000080079

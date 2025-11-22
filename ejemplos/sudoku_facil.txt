@@ -1,0 +1,13 @@
+# Sudoku - Formato TXT (Fácil)
+# 9 líneas con 9 dígitos cada una
+# 0 representa celda vacía
+
+536070100
+607195030
+098006060
+804060753
+420803091
+713020906
+061000280
+085419045
+009080579
